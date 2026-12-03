@@ -2,6 +2,12 @@
 
 Versions are `1.0.N`; `N` grows with every build. Each entry lists what changed for users.
 
+## 1.0.8081 — 2026-12-03
+
+- Fixed: when Perimeter closed (or was updated or uninstalled), desktop icons could come back next to their old
+  places instead of exactly on them, pushing other icons along a row. Every icon now returns to its own place. Only
+  an icon whose place is now taken by another icon moves, to the nearest free spot.
+
 ## 1.0.8079 — 2026-12-03
 
 - Fixed: moving a desktop icon that is not in a zone could bring every icon that is in a zone back onto the desktop
