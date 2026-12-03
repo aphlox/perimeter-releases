@@ -2,6 +2,16 @@
 
 Versions are `1.0.N`; `N` grows with every build. Each entry lists what changed for users.
 
+## 1.0.8079 — 2026-12-03
+
+- Fixed: moving a desktop icon that is not in a zone could bring every icon that is in a zone back onto the desktop
+  for up to a minute. Perimeter now notices this within a few seconds and tidies them away again.
+- Fixed: after **Organize by type** (or applying sorting rules by hand) the icons stayed visible on the desktop,
+  because Perimeter never asked whether it may hide them. It now asks once.
+- New: a short welcome on first start offers **Organize by type**, an empty zone, or nothing.
+- Fixed: the Appearance window could run past the bottom of the screen and hide its Save and Cancel buttons. It now
+  always fits on screen and scrolls when needed.
+
 ## 1.0.8076 — 2026-12-03
 
 - Fixed: closing a zone's Appearance window with the **X** button crashed Perimeter and left desktop icons hidden
