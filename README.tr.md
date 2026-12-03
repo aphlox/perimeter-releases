@@ -18,11 +18,6 @@
   <a href="README.md">English</a>
 </p>
 
-<p align="center">
-  <img src="docs/screenshots/zone-programs.png" alt="Masaüstünde program kısayollarını gruplayan bir Perimeter bölgesi" width="438">
-  <img src="docs/screenshots/zone-games.png" alt="Oyun kısayollarını gruplayan daha küçük bir bölge" width="441">
-</p>
-
 ---
 
 > **Bu depoda yalnızca sürüm dosyaları bulunur:** MSI kurulum dosyaları, sağlama toplamları ve Perimeter'ın yeni sürümü
@@ -59,10 +54,6 @@
   değişiklikleri.
 - **Türkçe ve İngilizce**, yeniden başlatmadan değiştirilebilir.
 - **Kaynak dostu:** boştayken yaklaşık %0 işlemci ve on bölgeyle 100 MB'ın altında bellek.
-
-<p align="center">
-  <img src="docs/screenshots/settings-general.png" alt="Perimeter Ayarlar, Genel sayfası: dil, oturum açılışında başlatma, masaüstü sağ tık menüsü" width="640">
-</p>
 
 ## Gereksinimler
 

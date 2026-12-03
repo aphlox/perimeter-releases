@@ -18,11 +18,6 @@
   <a href="README.tr.md">Türkçe</a>
 </p>
 
-<p align="center">
-  <img src="docs/screenshots/zone-programs.png" alt="A Perimeter zone on the desktop grouping program shortcuts" width="438">
-  <img src="docs/screenshots/zone-games.png" alt="A smaller zone grouping game shortcuts" width="441">
-</p>
-
 ---
 
 > **This repository contains release files only** — the MSI installers, their checksums and `latest.json`, the
@@ -31,7 +26,6 @@
 ## Contents
 
 - [Features](#features)
-- [Screenshots](#screenshots)
 - [Requirements](#requirements)
 - [Download and install](#download-and-install)
 - [First steps](#first-steps)
@@ -57,15 +51,6 @@
 - **Survives real life** — Explorer restarts, reboots, sleep, and monitor or resolution changes.
 - **English and Turkish**, switchable without a restart.
 - **Light on resources** — about 0 % CPU when idle and under 100 MB of memory with ten zones.
-
-## Screenshots
-
-The zones at the top of this page are real Perimeter zones on a Windows 11 desktop. Below is the Settings window
-(shown in Turkish; Perimeter switches between English and Turkish without a restart).
-
-<p align="center">
-  <img src="docs/screenshots/settings-general.png" alt="Perimeter Settings, General page: language, start at sign-in, desktop right-click menu" width="640">
-</p>
 
 ## Requirements
 
