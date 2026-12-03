@@ -2,7 +2,7 @@
 
 Versions are `1.0.N`; `N` grows with every build. Each entry lists what changed for users.
 
-## Unreleased
+## 1.0.8073 — 2026-12-03
 
 First public test release.
 
