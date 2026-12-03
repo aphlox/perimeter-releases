@@ -2,6 +2,12 @@
 
 Versions are `1.0.N`; `N` grows with every build. Each entry lists what changed for users.
 
+## 1.0.8076 — 2026-12-03
+
+- Fixed: closing a zone's Appearance window with the **X** button crashed Perimeter and left desktop icons hidden
+  until it was started again.
+- If Perimeter ever does crash, it now puts the desktop icons back on screen before it closes.
+
 ## 1.0.8073 — 2026-12-03
 
 First public test release.
