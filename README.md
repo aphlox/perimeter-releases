@@ -12,8 +12,6 @@
   <img alt="Status: beta" src="https://img.shields.io/badge/status-beta-orange">
 </p>
 
-<p align="center"><a href="#türkçe">Türkçe için aşağı kaydırın</a></p>
-
 ---
 
 > **This repository contains release files only** — the MSI installers, their checksums and `latest.json`, the
@@ -31,7 +29,6 @@
 - [Your files are safe](#your-files-are-safe)
 - [Troubleshooting](#troubleshooting)
 - [Reporting a problem](#reporting-a-problem)
-- [Türkçe](#türkçe)
 
 ## Features
 
@@ -149,69 +146,6 @@ Please include:
   you would rather not share.
 
 Perimeter is beta software built by a single developer. Thank you for testing it.
-
----
-
-## Türkçe
-
-> **Bu depoda yalnızca sürüm dosyaları bulunur:** MSI kurulum dosyaları, sağlama toplamları ve Perimeter'in yeni
-> sürümü haber vermek için okuduğu `latest.json`. Kaynak kod şimdilik gizlidir.
-
-### Özellikler
-
-- **Masaüstünde bölgeler:** Simgelerinizi gruplayan, tüm pencerelerin arkasında masaüstünde duran yarı saydam,
-  boyutlandırılabilir alanlar. Taşıyın, yeniden adlandırın, başlığa kadar katlayın, sekme ekleyin, renk seçin.
-- **Klasör pencereleri:** Herhangi bir klasörü masaüstünde canlı gösterin; simge, liste ve ayrıntı görünümü ve
-  `*.pdf;*.zip` gibi filtrelerle.
-- **Sıralama kuralları:** Masaüstüne gelen yeni öğeler kendiliğinden doğru bölgeye gider. *Türe göre düzenle* tek
-  adımda bölgeleri hazırlar.
-- **Hızlı gizleme:** Masaüstünde boş bir yere çift tıklayınca tüm bölgeler ve simgeler gizlenir, tekrar çift
-  tıklayınca geri gelir.
-- **Üstte gösterme:** **Ctrl+Alt+Space** bölgelerinizi tüm pencerelerin üstüne getirir.
-- **Anlık görüntüler, dışa ve içe aktarma**, Explorer yeniden başlamaları, yeniden başlatma, uyku ve monitör
-  değişikliklerine dayanıklılık.
-- **Türkçe ve İngilizce**, yeniden başlatmadan değiştirilebilir.
-
-### Gereksinimler
-
-Windows 10 sürüm 1903 veya üstü ya da Windows 11; x64 veya ARM64 işlemci. Yönetici izni ve ayrıca .NET kurulumu
-gerekmez.
-
-### İndirme ve kurulum
-
-1. **[En son sürümden](../../releases/latest)** bilgisayarınıza uygun MSI'ı indirin. Bilgisayarların çoğu için
-   `win-x64`, ARM (Snapdragon) bilgisayarlar için `win-arm64`. Emin değilseniz **Ayarlar › Sistem › Hakkında ›
-   Sistem türü**'ne bakın.
-2. MSI'ı çalıştırın. Yalnızca sizin kullanıcınıza kurulur, yönetici izni sorulmaz. Başlat menüsüne eklenir,
-   kurulum bitince açılır ve oturum açtığınızda kendiliğinden başlar (Ayarlar › Genel'den kapatabilirsiniz).
-3. **"Windows bilgisayarınızı korudu"** uyarısı çıkarsa: kurulum dosyaları henüz imzalı değil. **Ek bilgi › Yine de
-   çalıştır** seçin. Dosya engellendiyse sağ tık › **Özellikler** › **Engellemeyi kaldır** › **Tamam**.
-
-### Güncelleme
-
-Perimeter günde en fazla bir kez yeni sürüm olup olmadığına bakar ve varsa bildirim gösterir. Bildirime tıklayıp yeni
-MSI'ı indirin ve çalıştırın: sürüm yerinde yükseltilir, bölgeler ve ayarlar korunur. **Ayarlar › Gelişmiş ›
-Güncellemeler**'den elle kontrol edebilir veya otomatik kontrolü kapatabilirsiniz.
-
-### Kaldırma
-
-**Ayarlar › Uygulamalar › Yüklü uygulamalar › Perimeter › Kaldır.** Kaldırıcı önce Perimeter'i kapatır, böylece tüm
-simgeler masaüstüne döner. Ardından programı, Başlat menüsü kısayolunu ve oturum açılışı kaydını siler. **Bölgeleriniz
-ve ayarlarınız silinmez.** Onları da silmek isterseniz kaldırdıktan sonra `%AppData%\Perimeter` ve
-`%LocalAppData%\Perimeter` klasörlerini elle silin.
-
-### Gizlilik ve dosyalarınız
-
-- Hesap, telemetri veya analiz yok. Tek ağ isteği günde en fazla bir kez yapılan güncelleme kontrolüdür ve
-  kimlik bilgisi göndermez. Ayarlar › Gelişmiş › Güncellemeler'den kapatılabilir.
-- Perimeter dosyalarınızı asla taşımaz, yeniden adlandırmaz veya silmez; yalnızca simgenin nerede gösterildiğini
-  değiştirir. Perimeter kapanınca tüm simgeler masaüstüne döner.
-
-### Sorun bildirme
-
-Perimeter sürümünü (Ayarlar › Gelişmiş), Windows sürümünü (`winver`), ne yaptığınızı ve ne olduğunu, ayrıca
-`%LocalAppData%\Perimeter\logs` içindeki bugünün log dosyasını gönderin. Loglarda masaüstünüzdeki dosya adları
-bulunur; paylaşmak istemediklerinizi silebilirsiniz.
 
 ---
 
