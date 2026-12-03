@@ -1,0 +1,32 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Perimeter version
+      description: Settings › Advanced shows it, for example 1.0.8070
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Run `winver`, for example Windows 11 24H2 (26100.2605)
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: >-
+        Attach today's log from %LocalAppData%\Perimeter\logs (tray › Diagnostics › Open logs folder).
+        Logs contain desktop file names; remove anything you do not want to share.
