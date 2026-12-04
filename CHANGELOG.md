@@ -2,6 +2,26 @@
 
 Versions are `1.0.N`; `N` grows with every build. Each entry lists what changed for users.
 
+## 1.0.8101 — 2026-12-04
+
+- New: **Fade icons**. A zone's icons stay faded until the pointer is over the zone. Turn it on in the zone's
+  **⋯** menu or in the Appearance window, where you also set how faint they are.
+- New: **Match color to wallpaper**. A zone takes its colour from the wallpaper behind it and updates when the
+  wallpaper changes or the zone moves. Also in the **⋯** menu and the Appearance window.
+- Fixed: some icons (for example Steam, Riot Client, Recycle Bin and This PC) had rough, light edges inside zones.
+  They now look as smooth as on the desktop.
+- Fixed: a desktop icon outside the zones could jump back to its old place after you moved it. It now stays where
+  you drop it. With **Align icons to grid** on, it snaps to the nearest free grid cell, as Windows does.
+- Fixed: double-clicking the desktop to hide everything did nothing on PCs with a full-screen overlay running, such
+  as a GPU performance overlay.
+- Changed: Perimeter now draws with the processor by default, which keeps its memory use low on PCs whose graphics
+  driver holds on to memory. To draw with the graphics card instead, turn on **Use GPU rendering** in
+  Settings › Advanced.
+- New: if another program already uses **Ctrl+Alt+Space**, Perimeter picks a free shortcut instead and tells you
+  which one.
+- New: Perimeter warns you when another desktop organizer is running, because two organizers moving the same icons
+  fight each other.
+
 ## 1.0.8081 — 2026-12-03
 
 - Fixed: when Perimeter closed (or was updated or uninstalled), desktop icons could come back next to their old
