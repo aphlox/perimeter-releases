@@ -13,6 +13,10 @@
 </p>
 
 <p align="center">
+  <img src="docs/images/zones-overview.png" alt="Masaüstünde beş Perimeter bölgesi: Programs, Documents ve Archives sekmeli Files, Pictures, toplanmış Folders ve Media" width="100%">
+</p>
+
+<p align="center">
   <a href="../../releases/latest"><b>Son sürümü indir</b></a> ·
   <a href="CHANGELOG.md">Yenilikler</a> ·
   <a href="README.md">English</a>
@@ -38,20 +42,71 @@
 
 ## Özellikler
 
-- **Masaüstünde bölgeler:** masaüstü katmanında, tüm pencerelerin arkasında duran yarı saydam, boyutlandırılabilir
-  alanlar. Simgeleri içine sürükleyin; taşıyın, boyutlandırın, yeniden adlandırın, başlığa kadar toplayın, sekme
-  ekleyin, renk ve saydamlık seçin.
-- **Klasör pencereleri:** herhangi bir klasörü (yerel, OneDrive, ağ) masaüstünde canlı gösterir; simge, liste ve
-  ayrıntılar görünümü ve `*.pdf;*.zip` gibi bir filtre vardır.
-- **Sıralama kuralları:** yeni masaüstü öğeleri kendiliğinden doğru bölgeye gider (uzantı, ad, kısayol hedefi,
-  tarih veya boyuta göre). **Türe göre düzenle…** uygun bölgeleri tek adımda kurar.
+### Masaüstünde yaşayan bölgeler
+
+Bölge, masaüstü katmanında, tüm pencerelerin arkasında çizilen yarı saydam ve boyutlandırılabilir bir alandır.
+Simgeleri içine sürükleyin; Explorer'ın yeniden başlaması, yeniden başlatma, uyku ve monitör ya da çözünürlük
+değişikliklerinden sonra da orada kalırlar.
+
+- Bölgeleri taşıyın, boyutlandırın, yeniden adlandırın; yeniden adlandırmak için başlığa çift tıklayın.
+- **Sekmeler:** bir bölgeyi *Belgeler* ve *Arşivler* gibi birkaç sayfaya bölün.
+- **Toplama:** bölgeyi başlık çubuğuna kadar toplayın, bir tıkla yeniden açın.
+- Bölgedeki simgeleri ada, türe, tarihe veya boyuta göre sıralayın ya da elle dizin.
+
+### Klasör pencereleri
+
+<img src="docs/images/folder-window-details.png" alt="Ayrıntılar görünümünde ad, tarih, tür ve boyut sütunlarıyla bir Projects klasörünü gösteren klasör penceresi" width="100%">
+
+Klasör penceresi herhangi bir klasörü (yerel, OneDrive veya ağ paylaşımı) masaüstünde canlı gösterir. Yeni ve
+silinen dosyalar hemen görünür. Simge, liste veya ayrıntılar görünümünü seçin, istediğiniz sütuna göre sıralayın ve
+`*.pdf;*.zip` gibi kalıplarla filtreleyin. Explorer'daki gibi açın, dışarı sürükleyin, yeniden adlandırın veya
+Windows'un sağ tık menüsünü kullanın.
+
+### Her bölgeyi kendinize göre ayarlayın
+
+<img src="docs/images/appearance-editor.png" alt="Programs bölgesi için arka plan rengi, saydamlık, köşe yuvarlaklığı, simge boyutu, simge tonu ve canlı önizleme içeren Görünüm penceresi" width="100%">
+
+Her bölgenin kendi rengi, saydamlığı, köşe yuvarlaklığı, simge boyutu, simge tonu ve başlık stili vardır; siz
+değiştirirken önizleme canlı güncellenir. **Tüm bölgelere uygula…** görünümü bütün bölgelere kopyalar,
+**Varsayılan yap** yeni bölgelerde kullanır.
+
+### Soluk simgeler ve duvar kağıdı rengi
+
+<img src="docs/images/fade-and-wallpaper.png" alt="Yan yana üç bölge: normal bir bölge, simgeleri soluk bir bölge ve rengini arkasındaki duvar kağıdından alan bir bölge" width="100%">
+
+- **Simgeleri soldur:** işaretçi bölgenin üzerine gelene kadar simgeler soluk durur; kalabalık bir masaüstü sakin
+  görünür.
+- **Rengi duvar kâğıdına uydur:** bölge rengini arkasındaki duvar kağıdından alır ve duvar kağıdı değişince
+  güncellenir.
+
+İkisi de bölgenin **⋯** menüsünde ve Görünüm penceresinde bulunur.
+
+### Sıralama kuralları
+
+<img src="docs/images/rules-preview.png" alt="Masaüstü öğelerini, her birinin gideceği bölgeyi ve eşleşen kuralı listeleyen Değişiklikleri önizle penceresi" width="100%">
+
+Yeni masaüstü öğeleri uzantı, ad, kısayol hedefi, tarih veya boyuta göre kendiliğinden doğru bölgeye gider.
+**Türe göre düzenle…** uygun bölgeleri tek adımda kurar. Bir şey taşınmadan önce Perimeter hangi öğelerin bölgelere
+konacağını seçebileceğiniz bir önizleme gösterir ve geri alabilmeniz için önce bir anlık görüntü alır.
+
+### Hızlı gizleme ve öne getirme
+
+<img src="docs/images/overlay.png" alt="Karartılmış bir uygulama penceresinin üstünde gösterilen bölgeler" width="100%">
+
 - **Hızlı gizleme:** masaüstünde boş bir yere çift tıklayınca tüm bölgeler ve simgeler gizlenir; yeniden çift
   tıklayınca geri gelir.
-- **Öne getirme:** **Ctrl+Alt+Space** ile bölgeleriniz tüm pencerelerin üstüne gelir, sonra hemen geri dönersiniz.
-- **Anlık görüntüler, dışa ve içe aktarma:** otomatik düzen yedekleri ve başka bir bilgisayara taşıyabileceğiniz
-  düzenler.
-- **Gerçek kullanıma dayanıklı:** Explorer'ın yeniden başlaması, yeniden başlatma, uyku ve monitör ya da çözünürlük
-  değişiklikleri.
+- **Öne getirme:** **Ctrl+Alt+Space** ile bölgeleriniz tüm pencerelerin üstüne gelir; ihtiyacınız olanı açın ve
+  hemen işinize dönün.
+
+### Ayarlar
+
+<img src="docs/images/settings.png" alt="Genel sayfası açık Ayarlar penceresi" width="100%">
+
+Tek pencerede Genel (dil, Windows ile başlat), Bölgeler, Kurallar, Öne getirme, Hızlı gizleme ve
+Gelişmiş (güncellemeler, günlükler) sayfaları.
+
+- **Anlık görüntüler, dışa ve içe aktarma** (tepsi › Anlık görüntüler…): otomatik düzen yedekleri ve başka bir
+  bilgisayara taşıyabileceğiniz düzenler.
 - **Türkçe ve İngilizce**, yeniden başlatmadan değiştirilebilir.
 - **Kaynak dostu:** boştayken yaklaşık %0 işlemci ve on bölgeyle 100 MB'ın altında bellek.
 

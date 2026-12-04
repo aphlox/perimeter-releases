@@ -13,6 +13,10 @@
 </p>
 
 <p align="center">
+  <img src="docs/images/zones-overview.png" alt="Five Perimeter zones on a desktop: Programs, a Files zone with Documents and Archives tabs, Pictures, a rolled-up Folders zone and Media" width="100%">
+</p>
+
+<p align="center">
   <a href="../../releases/latest"><b>Download the latest version</b></a> ·
   <a href="CHANGELOG.md">What's new</a> ·
   <a href="README.tr.md">Türkçe</a>
@@ -38,19 +42,68 @@
 
 ## Features
 
-- **Zones on the desktop** — translucent, resizable areas that live on the desktop layer, behind all windows.
-  Drag icons in; move, resize, rename, roll up to the title bar, add tabs, pick colours and opacity.
-- **Folder Windows** — show any folder (local, OneDrive, network) live on the desktop, with icon, list and details
-  views and a filter such as `*.pdf;*.zip`.
-- **Sorting rules** — new desktop items go to the right zone automatically (by extension, name, shortcut target,
-  dates or size). *Organize by type* sets up sensible zones in one step.
-- **Quick-hide** — double-click an empty spot on the desktop to hide every zone and icon; double-click again to bring
+### Zones that live on the desktop
+
+A zone is a translucent, resizable area drawn on the desktop layer, behind every window. Drag icons into it and they
+stay there through Explorer restarts, reboots, sleep, and monitor or resolution changes.
+
+- Move, resize and rename zones; double-click the title to rename.
+- **Tabs:** split one zone into several pages, such as *Documents* and *Archives*.
+- **Roll up:** collapse a zone to its title bar and open it again with a click.
+- Sort the icons inside a zone by name, type, date or size, or arrange them by hand.
+
+### Folder Windows
+
+<img src="docs/images/folder-window-details.png" alt="A Folder Window showing a Projects folder in Details view with name, date, type and size columns" width="100%">
+
+A Folder Window shows any folder (local, OneDrive or a network share) live on the desktop. New and deleted files
+appear immediately. Choose icon, list or details view, sort by any column, and filter with patterns such as
+`*.pdf;*.zip`. Open, drag out, rename or use the normal Windows right-click menu, as in Explorer.
+
+### Make each zone your own
+
+<img src="docs/images/appearance-editor.png" alt="The Appearance window for the Programs zone, with background colour, opacity, corner radius, icon size, icon tint and a live preview" width="100%">
+
+Each zone has its own colour, opacity, corner radius, icon size, icon tint and title style, with a live preview while
+you change them. **Apply to all zones…** copies a look to every zone, and **Make default** uses it for new ones.
+
+### Fade icons and match the wallpaper
+
+<img src="docs/images/fade-and-wallpaper.png" alt="Three zones side by side: a normal zone, a zone with faded icons and a zone whose colour comes from the wallpaper behind it" width="100%">
+
+- **Fade icons:** a zone's icons stay faded until the pointer is over it, so a busy desktop looks calm.
+- **Match color to wallpaper:** the zone picks its colour from the part of the wallpaper behind it and updates when
+  the wallpaper changes.
+
+Both are in the zone's **⋯** menu and in the Appearance window.
+
+### Sorting rules
+
+<img src="docs/images/rules-preview.png" alt="The Preview changes window listing desktop items, the zone each goes to and the rule that matched it" width="100%">
+
+New desktop items go to the right zone automatically, by extension, name, shortcut target, date or size.
+**Organize by type** sets up sensible zones in one step. Before anything moves, Perimeter shows a preview where you
+choose which items to put into zones, and takes a snapshot first so you can undo it.
+
+### Quick-hide and overlay
+
+<img src="docs/images/overlay.png" alt="Zones shown above a dimmed application window" width="100%">
+
+- **Quick-hide:** double-click an empty spot on the desktop to hide every zone and icon; double-click again to bring
   them back.
-- **Overlay** — press **Ctrl+Alt+Space** to bring your zones above all windows, then go straight back.
-- **Snapshots, export and import** — automatic layout snapshots, and layouts you can move to another PC.
-- **Survives real life** — Explorer restarts, reboots, sleep, and monitor or resolution changes.
+- **Overlay:** press **Ctrl+Alt+Space** to bring your zones above all windows, open what you need, then go straight
+  back to work.
+
+### Settings
+
+<img src="docs/images/settings.png" alt="The Settings window on its General page" width="100%">
+
+One window with pages for General (language, start with Windows), Zones, Rules, Overlay, Quick-hide and
+Advanced (updates, logs).
+
+- **Snapshots, export and import** (tray › Snapshots…): automatic layout snapshots, and layouts you can move to another PC.
 - **English and Turkish**, switchable without a restart.
-- **Light on resources** — about 0 % CPU when idle and under 100 MB of memory with ten zones.
+- **Light on resources:** about 0 % CPU when idle and under 100 MB of memory with ten zones.
 
 ## Requirements
 
