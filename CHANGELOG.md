@@ -2,6 +2,16 @@
 
 Versions are `1.0.N`; `N` grows with every build. Each entry lists what changed for users.
 
+## 1.0.8107 — 2026-12-04
+
+- New: **Border opacity and thickness**. In a zone's Appearance window you can set how visible the zone's border is
+  and how thick it is (none, 1, 2 or 3 px). Both are included in **Make default** and **Apply to all zones**.
+- New: double-clicking the desktop now **fades** the zones out and back in instead of hiding them at once. With
+  Windows animations turned off, they still hide instantly.
+- Fixed: moving an icon to another tab of the same zone only worked with a quick release on the tab's name. Now you
+  can wait on the tab until it opens and drop the icon on its name or inside the tab.
+- Fixed: icons moved from one tab to another could stay faded on the new tab.
+
 ## 1.0.8101 — 2026-12-04
 
 - New: **Fade icons**. A zone's icons stay faded until the pointer is over the zone. Turn it on in the zone's
